@@ -16,16 +16,16 @@ resolution: |
 motion: email
 vote_record:
     - name: JD
-      date: 2008-04-19
       proposer: yes
-      via: email
       vote: 1
-    - name: SD
-      date: 2008-04-20
       via: email
-      vote: 1
-    - name: MB
       date: 2008-04-19
-      via: email
+    - name: SD
       vote: 1
+      via: email
+      date: 2008-04-20
+    - name: MB
+      vote: 1
+      via: email
+      date: 2008-04-19
 ```
