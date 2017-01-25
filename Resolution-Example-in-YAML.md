@@ -13,6 +13,7 @@ resolution: |
     purpose of the travel is within the guidelines of our mission/bylaws.
     
     The conference series is an autonomous project being supported by PGUS.
+motion: email
 vote_record:
     - name: JD
       date: 2008-04-19
