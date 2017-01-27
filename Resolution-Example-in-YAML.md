@@ -18,14 +18,11 @@ vote_record:
     - name: JD
       proposer: yes
       vote: 1
-      via: email
       date: 2008-04-19
     - name: SD
       vote: 1
-      via: email
       date: 2008-04-20
     - name: MB
       vote: 1
-      via: email
       date: 2008-04-19
 ```
